@@ -41,7 +41,7 @@ export default function Compra() {
         <h3>Qué pasará después</h3>
         <ol className="lista">
           {d.metodo === "transferencia" && <li>Haces la transferencia y envías el comprobante a Mucine.</li>}
-          {categoria.id === "senior" && <li>Mucine revisa tu brief o tu crédito.</li>}
+          {categoria.id === "senior" && <li>Mucine revisa tu participación en el BIFF o tu crédito.</li>}
           <li>Mucine confirma el pago y activa tu membresía.</li>
         </ol>
         <button className="boton" onClick={reiniciar}>Empezar de nuevo</button>
@@ -75,17 +75,17 @@ export default function Compra() {
 
           {p === 1 && categoria?.id === "senior" && <>
             <fieldset><legend>¿Cuál de los dos tienes? Con uno es suficiente.</legend>
-              {[["brief", "Participé en un brief"], ["credito", "Tengo un crédito en una película"]].map(([v, t]) => (
+              {[["biff", "Participé en el BIFF"], ["credito", "Tengo un crédito en una película"]].map(([v, t]) => (
                 <label key={v} className="opcion"><input type="radio" name="via" required value={v} checked={d.via === v} onChange={() => setD({ ...d, via: v })} /><span><strong>{t}</strong></span></label>
               ))}
             </fieldset>
             {d.via && <>
-              <label className="campo">{d.via === "brief" ? "¿En cuál brief y en qué año?" : "Película, año y tu crédito"}<input required {...campo("detalle")} /></label>
+              <label className="campo">{d.via === "biff" ? "¿En qué año y con qué obra o rol?" : "Película, año y tu crédito"}<input required {...campo("detalle")} /></label>
               <label className="campo">Enlace para verificarlo (opcional)<input type="url" placeholder="https://" {...campo("enlace")} /></label>
             </>}
             <p className="nota">Si no tienes ninguno de los dos, puedes volver al paso 1 y elegir Adherente.</p>
           </>}
-          {p === 1 && categoria?.id === "adherente" && <p>Esta categoría no pide créditos ni briefs. Puedes continuar.</p>}
+          {p === 1 && categoria?.id === "adherente" && <p>Esta categoría no pide créditos ni haber participado en el BIFF. Puedes continuar.</p>}
           {p === 1 && categoria?.id === "estudiante" && <label className="campo">¿Dónde estudias?<input required {...campo("institucion")} /></label>}
 
           {p === 2 && <>

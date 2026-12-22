@@ -5,7 +5,7 @@ export const metadata = { title: "Membresías" };
 
 const pasos = [
   ["Elige tu categoría", "Añade al carrito Senior, Adherente o Estudiante."],
-  ["Cumple el requisito", "Para Senior, cuéntanos en qué brief participaste o en qué película tienes crédito."],
+  ["Cumple el requisito", "Para Senior, cuéntanos en qué edición del BIFF participaste o en qué película tienes crédito."],
   ["Deja tus datos", "Nombre, correo, teléfono y ciudad."],
   ["Paga", "Por transferencia o en línea. Mucine confirma el pago y activa tu membresía."],
 ];

@@ -185,8 +185,8 @@ export const actividades = [
     texto: "Encuentros para aprender cómo se escribe, se graba y se entrega la música de una película. [Próximas fechas y temas.]",
   },
   {
-    titulo: "Briefs", foto: "/fotos/archivo.jpg",
-    texto: "Convocatorias en las que los compositores escriben música a partir de un encargo concreto. Haber participado en un brief te permite entrar como Senior. [Confirmar descripción.]",
+    titulo: "BIFF", foto: "/fotos/archivo.jpg",
+    texto: "El Bogotá International Film Festival es el escenario de nuestros cineconciertos. Si ya participaste en el BIFF, puedes entrar a Mucine como Senior.",
   },
 ];
 
@@ -212,14 +212,14 @@ export const categorias: Categoria[] = [
     nombre: "Senior",
     precio: 240000,
     para: "Para compositores que ya tienen experiencia en cine.",
-    requisito: "Haber participado en un brief o tener al menos un crédito en una película.",
+    requisito: "Haber participado en el BIFF o tener al menos un crédito en una película.",
   },
   {
     id: "adherente",
     nombre: "Adherente",
     precio: 150000,
     para: "Para quienes quieren hacer parte de Mucine y todavía no tienen créditos.",
-    requisito: "No necesitas créditos ni briefs previos.",
+    requisito: "No necesitas créditos ni haber participado en el BIFF.",
   },
   {
     id: "estudiante",
